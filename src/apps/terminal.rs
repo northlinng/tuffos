@@ -84,6 +84,8 @@ impl Term {
         cmd.env("TERM", "xterm-256color");
         // Окна рисуют полный цвет: без этой подсказки n.ui и многие TUI берут 256.
         cmd.env("COLORTERM", "truecolor");
+        // Программы n.suite по этой подсказке включают мышь и на широком экране.
+        cmd.env("TUFFOS", "1");
         cmd.cwd(dir);
         let child = pair.slave.spawn_command(cmd)?;
         drop(pair.slave);
