@@ -1,6 +1,7 @@
 <p align="center"><img src="banner.svg?v=3" alt="TuffOS project banner" width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/northlinng/tuffos/actions/workflows/ci.yml"><img src="https://github.com/northlinng/tuffos/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Rust-1.88%2B-555b5f?style=flat-square&logo=rust&logoColor=white" alt="Rust 1.88+">
   <img src="https://img.shields.io/badge/Platform-Linux-292d30?style=flat-square&logo=linux&logoColor=white" alt="Linux">
   <img src="https://img.shields.io/badge/Access-SSH-8b9093?style=flat-square&logo=openssh&logoColor=white" alt="SSH">
